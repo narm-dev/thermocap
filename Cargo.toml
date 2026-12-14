@@ -1,0 +1,30 @@
+[package]
+name = "thermocap"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.77"
+authors = ["narm-dev <narm@narm.dev>"]
+description = "Apple Silicon macOS thermal cap CLI with direct AppleSMC FFI, smooth fan curves, and atomic lease arbitration"
+license = "MIT"
+homepage = "https://narm.dev"
+repository = "https://github.com/narm-dev/thermocap"
+readme = "README.md"
+keywords = ["macos", "apple-silicon", "smc", "thermal", "fan"]
+categories = ["command-line-utilities", "hardware-support", "os::macos-apis"]
+
+[[bin]]
+name = "thcap"
+path = "src/main.rs"
+
+[dependencies]
+libc = "0.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
