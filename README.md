@@ -13,6 +13,16 @@ Single-binary Rust thermal cap CLI for Apple Silicon macOS — direct `IOKit` / 
 
 ## Installation
 
+### npm (Prebuilt Apple Silicon Binary)
+
+```bash
+npm install -g thermocap
+sudo thcap setup
+thcap doctor
+```
+
+Or run directly with `npx thermocap`.
+
 ### Cargo
 
 ```bash

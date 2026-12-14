@@ -1,0 +1,54 @@
+{
+  "name": "thermocap",
+  "version": "0.1.0",
+  "description": "Apple Silicon macOS thermal cap CLI (thcap) with direct AppleSMC FFI, smooth fan curves, and atomic lease arbitration",
+  "license": "MIT",
+  "author": "narm-dev <narm@narm.dev> (https://narm.dev)",
+  "homepage": "https://narm.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/narm-dev/thermocap.git"
+  },
+  "bugs": {
+    "url": "https://github.com/narm-dev/thermocap/issues"
+  },
+  "type": "module",
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs"
+    }
+  },
+  "bin": {
+    "thcap": "bin/thcap",
+    "thermocap": "bin/thcap"
+  },
+  "files": [
+    "bin/thcap",
+    "index.mjs",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "cpu": [
+    "arm64"
+  ],
+  "keywords": [
+    "macos",
+    "apple-silicon",
+    "smc",
+    "thermal",
+    "fan",
+    "cli",
+    "thcap",
+    "thermocap"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
