@@ -1,7 +1,7 @@
 class Thermocap < Formula
   desc "Apple Silicon macOS thermal cap CLI with direct AppleSMC FFI"
   homepage "https://github.com/narmahn/thermocap"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   depends_on :macos

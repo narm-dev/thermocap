@@ -1,6 +1,6 @@
 {
   "name": "thermocap",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Apple Silicon macOS thermal cap CLI (thcap) with direct AppleSMC FFI, smooth fan curves, and atomic lease arbitration",
   "license": "MIT",
   "author": "narmahn <narm@narm.dev> (https://narm.dev)",
