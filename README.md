@@ -34,7 +34,7 @@ thcap doctor
 ### Homebrew (Tap)
 
 ```bash
-brew install narm-dev/tap/thermocap
+brew install narmahn/tap/thermocap
 sudo thcap setup
 thcap doctor
 ```
@@ -75,4 +75,4 @@ Release artifacts are built on stable Rust (`opt-level = "z"`, LTO, stripped, `p
 
 ## License
 
-MIT — Copyright (c) 2026 [narm-dev](https://narm.dev)
+MIT — Copyright (c) 2026 [narmahn](https://narm.dev)
